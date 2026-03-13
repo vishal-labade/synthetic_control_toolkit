@@ -1,0 +1,12 @@
+{
+  "max_weight": 0.3994541868378033,
+  "top_donor_unit": "WA",
+  "top_donor_weight": 0.3994541868378033,
+  "effective_num_donors": 3.322717430658202,
+  "n_successful_placebos": 8,
+  "treated_rmspe_ratio_rank": 1,
+  "treated_abs_cum_effect_rank": 1,
+  "placebo_mean_rmspe_ratio": 1.4857096963552423,
+  "placebo_median_rmspe_ratio": 1.2314442125088818,
+  "share_placebos_ge_treated_abs_cum_effect": 0.0
+}

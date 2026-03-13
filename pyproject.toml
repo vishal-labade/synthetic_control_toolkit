@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "synthetic-control-toolkit"
+version = "0.1.0"
+description = "Lightweight synthetic control toolkit for aggregate intervention analysis."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy==1.26.4",
+  "pandas==2.2.3",
+  "scipy==1.13.1",
+  "PyYAML==6.0.2",
+  "matplotlib==3.9.2",
+  "pytest==8.3.3",
+  "jupyter==1.1.1",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

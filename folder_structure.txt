@@ -1,0 +1,38 @@
+synthetic_control_toolkit/
+├── README.md
+├── pyproject.toml
+├── requirements.txt
+├── configs/
+│   ├── base.yaml
+│   └── experiments/
+│       └── geo_rollout_001.yaml
+├── data/
+│   ├── raw/
+│   └── processed/
+├── docs/
+│   ├── 01_overview.md
+│   ├── 02_methodology.md
+│   ├── 03_assumptions_and_risks.md
+│   └── 04_interpreting_results.md
+├── notebooks/
+│   └── 01_walkthrough.ipynb
+├── outputs/
+│   └── .gitkeep
+├── src/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── data.py
+│   ├── simulate.py
+│   ├── validate.py
+│   ├── preprocess.py
+│   ├── fit.py
+│   ├── effects.py
+│   ├── placebos.py
+│   ├── diagnostics.py
+│   ├── plotting.py
+│   ├── reporting.py
+│   └── run_experiment.py
+└── tests/
+    ├── test_fit.py
+    ├── test_effects.py
+    └── test_validate.py

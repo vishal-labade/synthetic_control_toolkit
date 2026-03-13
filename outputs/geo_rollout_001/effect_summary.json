@@ -1,0 +1,16 @@
+{
+  "experiment_id": "geo_rollout_001",
+  "treated_unit": "CA",
+  "fit_success": true,
+  "fit_status": 0,
+  "fit_message": "Optimization terminated successfully",
+  "objective_value": 1.3455246898940272,
+  "pre_rmspe": 0.8727578395850842,
+  "post_rmspe": 6.016342877149466,
+  "rmspe_ratio": 6.893484772373608,
+  "avg_post_effect": 5.667565450954706,
+  "cumulative_post_effect": 147.35670172482236,
+  "pct_lift_post": 4.440902319010571,
+  "n_pre_periods": 65,
+  "n_post_periods": 26
+}

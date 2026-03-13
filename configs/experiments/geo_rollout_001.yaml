@@ -1,0 +1,31 @@
+experiment_id: geo_rollout_001
+
+data_path: data/raw/simulated_geo_panel.csv
+output_root: outputs
+
+unit_column: unit_id
+date_column: date
+outcome_column: outcome
+
+treated_unit: CA
+donor_units:
+  - NV
+  - AZ
+  - OR
+  - WA
+  - TX
+  - CO
+  - UT
+  - NM
+
+pre_period:
+  start: "2024-01-07"
+  end: "2025-03-30"
+
+post_period:
+  start: "2025-04-06"
+  end: "2025-09-28"
+
+run_placebos: true
+make_plots: true
+random_seed: 42
